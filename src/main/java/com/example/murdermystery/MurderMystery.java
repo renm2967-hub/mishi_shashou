@@ -240,7 +240,7 @@ public class MurderMystery extends JavaPlugin {
                 }
                 if (!detective.getInventory().contains(Material.ARROW)) {
                     detective.getInventory().setItem(9, new ItemStack(Material.ARROW, 1));
-                    detective.playSound(detective.getLocation(), Sound.ITEM_ARROW_HIT_PLAYER, 0.8f, 1.5f);
+                    detective.playSound(detective.getLocation(), Sound.ENTITY_ARROW_HIT_PLAYER, 0.8f, 1.5f);
                 }
             }
         }.runTaskLater(this, 100L);
