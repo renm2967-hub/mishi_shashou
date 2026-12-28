@@ -1,0 +1,8 @@
+name: MurderMystery
+version: 2.0
+main: com.example.murdermystery.MurderMystery
+api-version: '1.20'
+commands:
+  mm:
+    description: 密室杀手管理指令
+    usage: /mm <start | stop | addgold | cleargold>
