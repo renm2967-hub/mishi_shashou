@@ -90,7 +90,7 @@ public class GameListener implements Listener {
             return;
         }
         p.setCooldown(Material.IRON_SWORD, 100); // 5 秒冷却
-        p.playSound(p.getLocation(), Sound.ENTITY_TRIDENT_THROW, 0.9f, 1.4f);
+        p.playSound(p.getLocation(), Sound.ITEM_TRIDENT_THROW, 0.9f, 1.4f);
 
         Location spawnLoc = p.getEyeLocation().clone().add(0, -0.7, 0);
         Vector direction = p.getEyeLocation().getDirection().normalize().multiply(1.25);
